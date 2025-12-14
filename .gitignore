@@ -59,3 +59,4 @@ obj/
 *.bak
 
 .github
+!lvgl/examples/widgets/obj
